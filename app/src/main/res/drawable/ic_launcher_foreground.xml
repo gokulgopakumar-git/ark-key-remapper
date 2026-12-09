@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White ARK geometric wordmark centered in adaptive icon 66dp safe zone (width 56dp inside 108dp) -->
+    <group
+        android:translateX="26"
+        android:translateY="48.21"
+        android:scaleX="0.0224"
+        android:scaleY="0.0224">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M0,517 L328,46 C362,12 406,0 453,0 C500,0 544,12 578,46 L905,517 L803,517 L492,98 C478,80 466,76 453,76 C440,76 428,80 414,98 L102,517 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M957,0 L1495,0 C1612,0 1688,66 1688,162 C1688,242 1632,298 1538,314 L1673,517 L1560,517 L1422,318 L1043,318 L1043,517 L957,517 Z M1043,84 L1043,238 L1492,238 C1562,238 1600,206 1600,161 C1600,116 1562,84 1492,84 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M1768,0 L1854,0 L1854,216 L2164,216 C2192,216 2208,206 2224,186 L2385,0 L2499,0 L2290,236 C2278,250 2278,266 2290,280 L2485,517 L2371,517 L2222,332 C2206,312 2190,302 2162,302 L1854,302 L1854,517 L1768,517 Z" />
+    </group>
+</vector>

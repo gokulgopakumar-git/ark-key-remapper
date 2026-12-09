@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet"
+    android:orientation="vertical">
+
+    <!-- Top Drag Handle -->
+    <View
+        android:layout_width="38dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_pill_dark" />
+
+    <!-- Header Block -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="12dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="6dp"
+                android:layout_height="6dp"
+                android:background="@drawable/bg_status_dot_red" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="7dp"
+                android:fontFamily="monospace"
+                android:letterSpacing="0.08"
+                android:text="@string/guide_sheet_header"
+                android:textColor="@color/ark_primary"
+                android:textSize="10.5sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="-0.02"
+            android:text="@string/guide_sheet_title"
+            android:textColor="@color/text_primary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/stroke_dark" />
+
+    <!-- Scrollable Detailed Guide Content -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:maxHeight="520dp"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Section 1: Overview -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:letterSpacing="0.06"
+                android:text="// 01. HARDWARE KEY INTERCEPTION"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="sans-serif"
+                android:lineSpacingMultiplier="1.25"
+                android:text="ARK captures hardware keyCode and scanCode events at the OS accessibility layer across Android 14+ devices, executing mapped gestures cleanly while letting unmapped keys pass through unchanged."
+                android:textColor="@color/text_primary"
+                android:textSize="12.5sp" />
+
+            <!-- Section 2: 4 Gestures -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="monospace"
+                android:letterSpacing="0.06"
+                android:text="// 02. THE 4 GESTURE TRIGGERS"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="sans-serif"
+                android:lineSpacingMultiplier="1.25"
+                android:text="• SINGLE PRESS: Fires immediately (or after the 300ms multi-tap window when multi-taps are bound).\n• DOUBLE PRESS: Rapid two taps.\n• TRIPLE PRESS: Rapid three taps.\n• LONG PRESS: Hold for 600 milliseconds with haptic confirmation.\n\nActive triggers are highlighted in Electric Lime (#C1EA38); unassigned triggers remain unmapped and do not block other gestures."
+                android:textColor="@color/text_primary"
+                android:textSize="12.5sp" />
+
+            <!-- Section 3: Setup & Restricted Settings -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="monospace"
+                android:letterSpacing="0.06"
+                android:text="// 03. SETUP &amp; SIDELOAD PERMISSIONS"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="sans-serif"
+                android:lineSpacingMultiplier="1.25"
+                android:text="1. Accessibility Service:\nTap the Engine hero card on the dashboard, locate 'ARK' under Downloaded / Installed Services, and toggle it ON.\n\n2. Android 14/15 Sideloaded Builds:\nIf Android grays out the toggle, tap 'App Info' below → top-right ⋮ → 'Allow restricted settings' → authenticate with PIN/biometric."
+                android:textColor="@color/text_primary"
+                android:textSize="12.5sp" />
+
+            <!-- Section 4: Available Actions -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="monospace"
+                android:letterSpacing="0.06"
+                android:text="// 04. SHORTCUT ACTIONS BREAKDOWN"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="sans-serif"
+                android:lineSpacingMultiplier="1.25"
+                android:text="• Cycle Ring / Vibrate / Silent: Cycles sound modes cleanly (grant DND access for Silent).\n• Voice Assistant: Launches your Digital Assistant (or triggers native KEYCODE_ASSIST overlay when optional Shizuku is active).\n• Toggle Flashlight: Instant rear LED torch toggle.\n• Open Camera: Launches camera (uses secure camera over lock screen when locked).\n• Media Play / Pause: Controls active audio playback.\n• Take Screenshot: System screenshot capture.\n• Open Installed App: Launch any installed app cleanly."
+                android:textColor="@color/text_primary"
+                android:textSize="12.5sp" />
+
+            <!-- Section 5: Troubleshooting & FAQ -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="monospace"
+                android:letterSpacing="0.06"
+                android:text="// 05. TROUBLESHOOTING &amp; FAQ"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvGuideOemTip"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="sans-serif"
+                android:lineSpacingMultiplier="1.25"
+                android:text="@string/guide_card_troubleshoot_desc"
+                android:textColor="@color/text_primary"
+                android:textSize="12.5sp" />
+
+            <!-- Section 6: Multi-Brand Permissions & Optional Shizuku -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="monospace"
+                android:letterSpacing="0.06"
+                android:text="@string/setup_permissions_header"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/rowSetupOverlay"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_bento_card_dark"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="14dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/setup_overlay_label"
+                    android:textColor="@color/ark_on_surface"
+                    android:textSize="12.5sp" />
+
+                <TextView
+                    android:id="@+id/tvOverlayStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="@string/status_allow"
+                    android:textColor="@color/ark_primary"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowSetupBattery"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_bento_card_dark"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="14dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/setup_battery_label"
+                    android:textColor="@color/ark_on_surface"
+                    android:textSize="12.5sp" />
+
+                <TextView
+                    android:id="@+id/tvBatteryStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="@string/status_optimize"
+                    android:textColor="@color/ark_primary"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowSetupAppInfo"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_bento_card_dark"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="14dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/setup_restricted_label"
+                    android:textColor="@color/ark_on_surface"
+                    android:textSize="12.5sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="@string/status_open"
+                    android:textColor="@color/ark_on_surface_muted"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowSetupShizuku"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_bento_card_dark"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="14dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/setup_shizuku_label"
+                    android:textColor="@color/ark_on_surface"
+                    android:textSize="12.5sp" />
+
+                <TextView
+                    android:id="@+id/tvShizukuStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="@string/status_shizuku_missing"
+                    android:textColor="@color/ark_on_surface_muted"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Bottom Dock: Done Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_bottom_dock"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="14dp">
+
+        <TextView
+            android:id="@+id/tvGuideDockTag"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.06"
+            android:text="@string/picker_dock_tag"
+            android:textColor="@color/text_tertiary"
+            android:textSize="10sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGuideDone"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:backgroundTint="@color/btn_light_bg"
+            android:fontFamily="sans-serif-medium"
+            android:paddingHorizontal="24dp"
+            android:text="@string/btn_done"
+            android:textColor="@color/btn_light_text"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:cornerRadius="100dp"
+            app:elevation="0dp" />
+    </LinearLayout>
+
+</LinearLayout>
+

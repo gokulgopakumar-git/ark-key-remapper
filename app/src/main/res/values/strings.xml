@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ARK</string>
+    <string name="accessibility_service_label">ARK</string>
+    <string name="accessibility_service_summary">Universal hardware &amp; external button remapper</string>
+    <string name="accessibility_service_description">ARK intercepts your mapped hardware, volume, camera, Bluetooth, and OEM buttons across Android 14+ devices to trigger custom multi-press actions while honoring per-key app and window exclusions.</string>
+
+    <!-- Welcome & Onboarding -->
+    <string name="welcome_headline_prefix">"Every Button,\nYour "</string>
+    <string name="welcome_headline_accent">Rules.</string>
+    <string name="welcome_subtitle">Turn any hardware key, volume button, or OEM shortcut into instant multi-press actions.</string>
+    <string name="welcome_cta_desc">Continue to ARK</string>
+
+    <!-- Home Bento Dashboard -->
+    <string name="cd_ark_logo">ARK</string>
+    <string name="cd_add_new_key">Record new key</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_hardware">Hardware</string>
+    <string name="filter_media_bt">Media/BT</string>
+
+    <string name="hero_service_label">Accessibility Service</string>
+    <string name="hero_engine_active">Engine Active</string>
+    <string name="hero_engine_inactive">Tap to Enable</string>
+    <string name="hero_engine_sub_active">Tap to manage permissions or pause</string>
+    <string name="hero_engine_sub_inactive">Accessibility Service is paused</string>
+    <string name="hero_badge_ready">LIVE</string>
+    <string name="hero_badge_off">OFF</string>
+
+    <string name="bento_mapped_keys">Mapped\nKeys</string>
+    <string name="bento_active_gestures">Active\nGestures</string>
+    <string name="cd_gesture_options">User guide &amp; options</string>
+    <string name="empty_keys_title">No keys in this filter</string>
+    <string name="empty_keys_subtitle">Tap + to record any physical button, volume key, or Bluetooth remote.</string>
+
+    <!-- Record New Key Sheet -->
+    <string name="record_sheet_title">Record New Key</string>
+    <string name="record_sheet_prompt">Press any physical button to detect…</string>
+    <string name="record_sheet_captured_prompt">Hardware key captured. Ready to assign gestures.</string>
+    <string name="record_sheet_power_warning">Power button is blocked by default to prevent accidental lockouts. Press another button.</string>
+    <string name="record_sheet_listening">LISTENING · SCANCODE READY</string>
+    <string name="record_sheet_detected_format">DETECTED: %1$s</string>
+    <string name="record_sheet_power_blocked">BLOCKED: KEYCODE_POWER</string>
+    <string name="record_sheet_supported_hint">Supports Volume, OEM, Camera &amp; Bluetooth keys</string>
+    <string name="record_sheet_edit_key">Edit Key</string>
+    <string name="record_sheet_close_desc">Close key recorder</string>
+
+    <!-- Gesture Editor -->
+    <string name="cd_back_dashboard">Back to Dashboard</string>
+    <string name="cd_toggle_key_enabled">Enable key remapping</string>
+    <string name="gesture_single_press">SINGLE PRESS</string>
+    <string name="gesture_double_press">DOUBLE PRESS</string>
+    <string name="gesture_triple_press">TRIPLE PRESS</string>
+    <string name="gesture_long_press">LONG PRESS · 600MS</string>
+    <string name="gesture_single_label">Single Press</string>
+    <string name="gesture_double_label">Double Press</string>
+    <string name="gesture_triple_label">Triple Press</string>
+    <string name="gesture_long_label">Long Press</string>
+    <string name="gesture_hint_instant">Instant trigger</string>
+    <string name="gesture_hint_double">300ms multi-tap window</string>
+    <string name="gesture_hint_triple">3 rapid taps</string>
+    <string name="gesture_hint_long">600ms hold + haptic</string>
+    <string name="app_exceptions_title">App Exceptions</string>
+    <string name="app_exceptions_desc">Pause custom gestures in selected apps or windows</string>
+    <string name="app_exceptions_add">+ Add App</string>
+    <string name="btn_save_key_mapping">Save Key Mapping</string>
+    <string name="btn_delete_key">Remove Key</string>
+    <string name="delete_key_confirm_title">Remove Key Mapping?</string>
+    <string name="delete_key_confirm_message">Stop intercepting %1$s and delete its saved gestures?</string>
+
+    <!-- Action Picker Popup -->
+    <string name="picker_gesture_header">TRIGGER // HARDWARE GESTURE</string>
+    <string name="picker_title_format">Choose Action for %1$s</string>
+    <string name="group_general_sound">// GENERAL &amp; SOUND</string>
+    <string name="group_general_sound_count">01-03</string>
+    <string name="group_quick_tools">// QUICK TOOLS &amp; CAPTURE</string>
+    <string name="group_quick_tools_count">04-07</string>
+    <string name="group_applications">// APPLICATIONS</string>
+    <string name="group_applications_count">08</string>
+    <string name="picker_dock_tag">ARK // UNIVERSAL ENGINE</string>
+    <string name="picker_dock_tag_format">ARK // %1$s</string>
+    <string name="btn_done">Done</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Actions -->
+    <string name="action_none">None (Unmapped)</string>
+    <string name="action_flashlight">Toggle Flashlight</string>
+    <string name="action_camera">Open Camera</string>
+    <string name="action_media_play_pause">Media Play / Pause</string>
+    <string name="action_screenshot">Take Screenshot</string>
+    <string name="action_cycle_ringer">Cycle Ring / Vibrate / Silent</string>
+    <string name="action_voice_assistant">Voice Assistant</string>
+    <string name="action_launch_app">Open Installed App…</string>
+    <string name="summary_app_prefix">Open: %1$s</string>
+
+    <!-- Ringer Modes -->
+    <string name="ringer_mode_normal">Ringer: Ring</string>
+    <string name="ringer_mode_vibrate">Ringer: Vibrate</string>
+    <string name="ringer_mode_silent">Ringer: Silent</string>
+    <string name="ringer_dnd_hint">Ringer: %1$s (Grant DND access for Silent)</string>
+
+    <!-- Dialogs & Prompts -->
+    <string name="status_restricted_hint">On Android 14/15 sideloaded builds, open App Info → ⋮ → Allow restricted settings before enabling.</string>
+    <string name="dnd_dialog_title">Do Not Disturb Access Needed</string>
+    <string name="dnd_dialog_message">To switch into Silent Mode on Android, ARK requires Do Not Disturb (Notification Policy) access. Would you like to grant it now?</string>
+    <string name="dnd_dialog_grant">Open Settings</string>
+    <string name="accessibility_disclosure_title">Accessibility Service Disclosure</string>
+    <string name="accessibility_disclosure_message">ARK uses Android\'s AccessibilityService API solely to:\n\n• Intercept hardware and external button presses (keyCode / scanCode) so your Single, Double, Triple, and Long Press actions run globally.\n• Read the active foreground package and window title solely on-device to honor your App Exceptions rules.\n\nData Privacy Guarantee:\nARK uses zero internet permissions and never reads screen content, passwords, messages, or soft-keyboard typing. All settings stay encrypted on your device.</string>
+    <string name="accessibility_disclosure_agree">Agree &amp; Continue</string>
+    <string name="accessibility_disclosure_decline">Not Now</string>
+
+    <string name="dialog_select_action_title">Choose Action for %1$s</string>
+    <string name="dialog_select_app_title">Select Launchable App</string>
+    <string name="dialog_select_exception_app_title">Exclude App From Remapping</string>
+    <string name="dialog_loading_apps">Loading installed apps…</string>
+    <string name="dialog_no_apps_found">No launchable apps found.</string>
+    <string name="dialog_ok">OK</string>
+    <string name="camera_permission_hint">Camera permission can be granted for flashlight toggle reliability.</string>
+    <string name="assistant_unavailable_toast">No digital assistant available on this device</string>
+
+    <!-- User Guide & Setup Sheet -->
+    <string name="guide_sheet_header">ARK // ENGINE MANUAL</string>
+    <string name="guide_sheet_title">ARK Key Remapper</string>
+    <string name="guide_card_setup_title">1. ACCESSIBILITY ENGINE</string>
+    <string name="guide_card_setup_desc">Enable ARK in Accessibility Settings so it can intercept hardware &amp; Bluetooth key events.\n\n• Android 14/15 Sideloads: If settings are grayed out, open App Info → ⋮ → Allow restricted settings.</string>
+    <string name="guide_card_gestures_title">2. PER-KEY MULTI-GESTURES</string>
+    <string name="guide_card_gestures_desc">Each mapped button runs an independent state machine supporting:\n• Single Press: Instant shortcut.\n• Double &amp; Triple Press: 300ms multi-tap window.\n• Long Press: 600ms hold with haptic feedback.</string>
+    <string name="guide_card_actions_title">3. RECORD ANY HARDWARE KEY</string>
+    <string name="guide_card_actions_desc">Tap + on the dashboard to listen live for Volume, Camera, Bluetooth Headset, or OEM side/AI buttons. Power and system navigation keys are guarded to prevent lockouts.</string>
+    <string name="guide_card_troubleshoot_title">4. APP EXCEPTIONS &amp; TIPS</string>
+    <string name="guide_card_troubleshoot_desc">• App Exceptions: Pause remapping cleanly inside Camera, Recorder, or OEM AI apps.\n• Battery: Set battery usage to \"Unrestricted\" for reliable background interception.</string>
+    <string name="setup_permissions_header">// DEVICE PERMISSIONS &amp; SHIZUKU (ANDROID 14+)</string>
+    <string name="setup_overlay_label">Display Over Other Apps (BAL)</string>
+    <string name="setup_battery_label">Battery Optimization</string>
+    <string name="setup_restricted_label">App Info (Restricted Settings)</string>
+    <string name="setup_shizuku_label">Shizuku Floating Overlay (Optional)</string>
+    <string name="status_granted">GRANTED</string>
+    <string name="status_allow">ALLOW</string>
+    <string name="status_open">OPEN</string>
+    <string name="status_unrestricted">UNRESTRICTED</string>
+    <string name="status_optimize">CONFIGURE</string>
+    <string name="status_shizuku_active">ACTIVE</string>
+    <string name="status_shizuku_grant">GRANT</string>
+    <string name="status_shizuku_stopped">NOT RUNNING</string>
+    <string name="status_shizuku_missing">NOT INSTALLED</string>
+</resources>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_welcome_glow"
+    android:paddingStart="36dp"
+    android:paddingEnd="28dp"
+    android:paddingBottom="48dp">
+
+    <!-- Brand & Copy Block anchored in lower half matching Stitch layout -->
+    <LinearLayout
+        android:id="@+id/brandCopyBlock"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@id/btnWelcomeContinue"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.82">
+
+        <ImageView
+            android:id="@+id/ivWelcomeWordmark"
+            android:layout_width="88dp"
+            android:layout_height="18dp"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="@string/cd_ark_logo"
+            android:scaleType="fitStart"
+            android:src="@drawable/ic_ark_wordmark"
+            app:tint="@color/ark_on_surface" />
+
+        <TextView
+            android:id="@+id/tvWelcomeHeadline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-bold"
+            android:letterSpacing="-0.025"
+            android:lineSpacingMultiplier="1.08"
+            android:textColor="@color/ark_on_surface"
+            android:textSize="32sp" />
+
+        <TextView
+            android:id="@+id/tvWelcomeSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:alpha="0.75"
+            android:fontFamily="sans-serif"
+            android:lineSpacingMultiplier="1.3"
+            android:text="@string/welcome_subtitle"
+            android:textColor="@color/ark_on_surface"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Bottom-Right Circular Electric Lime CTA Button (56dp) -->
+    <FrameLayout
+        android:id="@+id/btnWelcomeContinue"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_circle_lime"
+        android:clickable="true"
+        android:contentDescription="@string/welcome_cta_desc"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_arrow_forward"
+            app:tint="@color/ark_on_primary" />
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

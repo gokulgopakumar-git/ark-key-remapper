@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base Obsidian Canvas -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/ark_canvas" />
+        </shape>
+    </item>
+    <!-- Top-down Electric Lime radial ambient glow -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.68"
+                android:centerY="0.0"
+                android:gradientRadius="65%p"
+                android:startColor="#B8C1EA38"
+                android:centerColor="#5C8AAD12"
+                android:endColor="#00060606" />
+        </shape>
+    </item>
+    <!-- Subtle bottom ambient tint -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.45"
+                android:centerY="1.05"
+                android:gradientRadius="45%p"
+                android:startColor="#2E7D9C00"
+                android:endColor="#00060606" />
+        </shape>
+    </item>
+</layer-list>

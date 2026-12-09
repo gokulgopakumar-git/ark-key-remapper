@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ARK Brand & Stitch Design System Tokens -->
+    <color name="ark_canvas">#060606</color>
+    <color name="ark_on_canvas">#FFFFFF</color>
+    <color name="ark_surface">#060606</color>
+    <color name="ark_on_surface">#FFFFFF</color>
+    <color name="ark_on_surface_muted">#BFBFBF</color>
+
+    <color name="ark_surface_container">#181818</color>
+    <color name="ark_on_surface_container">#FFFFFF</color>
+    <color name="ark_surface_container_elevated">#222222</color>
+    <color name="ark_on_surface_container_elevated">#FFFFFF</color>
+
+    <color name="ark_primary">#C1EA38</color>
+    <color name="ark_on_primary">#060606</color>
+    <color name="ark_primary_glow">#7D9C00</color>
+
+    <color name="ark_accent_yellow">#FDE047</color>
+    <color name="ark_on_accent_yellow">#060606</color>
+    <color name="ark_accent_light">#F4F4F5</color>
+    <color name="ark_on_accent_light">#060606</color>
+
+    <color name="ark_inverse_surface">#FFFFFF</color>
+    <color name="ark_on_inverse_surface">#060606</color>
+
+    <color name="ark_outline">#2C2C2E</color>
+    <color name="ark_error">#FF5449</color>
+    <color name="ark_on_error">#060606</color>
+
+    <!-- Compatibility Aliases mapped to ARK tokens -->
+    <color name="surface_dark">#060606</color>
+    <color name="card_dark">#181818</color>
+    <color name="subcard_dark">#222222</color>
+    <color name="stroke_dark">#2C2C2E</color>
+    <color name="stroke_pill">#2C2C2E</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#BFBFBF</color>
+    <color name="text_tertiary">#8E8E93</color>
+    <color name="status_green_dot">#C1EA38</color>
+    <color name="badge_green_bg">#1A2408</color>
+    <color name="badge_green_text">#C1EA38</color>
+    <color name="status_red_dot">#C1EA38</color>
+    <color name="status_grey_dot">#636366</color>
+    <color name="badge_red_bg">#2A1010</color>
+    <color name="badge_red_text">#FF5449</color>
+    <color name="btn_light_bg">#C1EA38</color>
+    <color name="btn_light_text">#060606</color>
+    <color name="btn_outlined_bg">#181818</color>
+    <color name="circle_icon_bg">#222222</color>
+    <color name="ic_launcher_background">#060606</color>
+</resources>

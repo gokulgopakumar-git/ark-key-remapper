@@ -1,0 +1,25 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+
+# Signing credentials & local environment
+keystore.properties
+*.jks
+*.keystore
+
+# Local debug screenshots / temporary root captures
+/gemini_*.png

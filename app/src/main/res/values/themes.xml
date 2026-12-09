@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Ark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/ark_canvas</item>
+        <item name="android:colorBackground">@color/ark_canvas</item>
+        <item name="colorPrimary">@color/ark_primary</item>
+        <item name="colorOnPrimary">@color/ark_on_primary</item>
+        <item name="colorSurface">@color/ark_surface_container</item>
+        <item name="colorOnSurface">@color/ark_on_surface</item>
+        <item name="colorError">@color/ark_error</item>
+        <item name="colorOnError">@color/ark_on_error</item>
+        <item name="android:statusBarColor">@color/ark_canvas</item>
+        <item name="android:navigationBarColor">@color/ark_canvas</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="bottomSheetDialogTheme">@style/Theme.Ark.BottomSheetDialog</item>
+    </style>
+
+    <style name="Theme.Ark.BottomSheetDialog" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Ark.BottomSheet</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:backgroundDimAmount">0.75</item>
+    </style>
+
+    <style name="Widget.Ark.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+    </style>
+</resources>

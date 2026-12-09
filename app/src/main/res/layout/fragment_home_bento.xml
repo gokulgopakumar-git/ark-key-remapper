@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ark_canvas"
+    android:clipToPadding="false"
+    android:overScrollMode="never"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="20dp"
+        android:paddingBottom="32dp">
+
+        <!-- Top Bar: Compact #c1ea38 ARK Wordmark + 44dp Circular '+' Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingVertical="4dp">
+
+            <ImageView
+                android:id="@+id/ivHomeLogo"
+                android:layout_width="78dp"
+                android:layout_height="16dp"
+                android:contentDescription="@string/cd_ark_logo"
+                android:scaleType="fitStart"
+                android:src="@drawable/ic_ark_wordmark"
+                app:tint="@color/ark_primary" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <FrameLayout
+                android:id="@+id/btnAddKey"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_circle_lime"
+                android:clickable="true"
+                android:contentDescription="@string/cd_add_new_key"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackgroundBorderless">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_add"
+                    app:tint="@color/ark_on_primary" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Horizontal Pill Filter Row -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:overScrollMode="never"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingVertical="4dp">
+
+                <TextView
+                    android:id="@+id/pillActive"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_pill_selected"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-medium"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="8dp"
+                    android:text="@string/filter_active"
+                    android:textColor="@color/ark_on_inverse_surface"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/pillHardware"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_pill_unselected"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-medium"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="8dp"
+                    android:text="@string/filter_hardware"
+                    android:textColor="@color/ark_on_surface_container"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/pillMediaBt"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_pill_unselected"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-medium"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="8dp"
+                    android:text="@string/filter_media_bt"
+                    android:textColor="@color/ark_on_surface_container"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- Row 1: Full-width Hero Accessibility Service Card (#c1ea38 when active) -->
+        <LinearLayout
+            android:id="@+id/cardEngineHero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_bento_card_lime"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            android:minHeight="144dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="top"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvHeroServiceLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:alpha="0.80"
+                        android:fontFamily="sans-serif-medium"
+                        android:text="@string/hero_service_label"
+                        android:textColor="@color/ark_on_primary"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tvHeroStatusTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="sans-serif-bold"
+                        android:letterSpacing="-0.02"
+                        android:text="@string/hero_engine_active"
+                        android:textColor="@color/ark_on_primary"
+                        android:textSize="28sp" />
+                </LinearLayout>
+
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_circle_canvas">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_arrow_outward"
+                        app:tint="@color/ark_on_canvas" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvHeroStatusSub"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:alpha="0.85"
+                    android:fontFamily="sans-serif"
+                    android:text="@string/hero_engine_sub_active"
+                    android:textColor="@color/ark_on_primary"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvHeroStatusPill"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_pill_translucent_dark"
+                    android:fontFamily="monospace"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="4dp"
+                    android:text="@string/hero_badge_ready"
+                    android:textColor="@color/ark_on_primary"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Row 2: 2-Column Stat Bento Cards (#F4F4F5 & #FDE047) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <!-- Left Card: #F4F4F5 Off-White -->
+            <LinearLayout
+                android:id="@+id/cardMappedKeys"
+                android:layout_width="0dp"
+                android:layout_height="152dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_bento_card_light"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-bold"
+                    android:lineSpacingMultiplier="1.1"
+                    android:text="@string/bento_mapped_keys"
+                    android:textColor="@color/ark_on_accent_light"
+                    android:textSize="18sp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <TextView
+                    android:id="@+id/tvMappedKeysCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-bold"
+                    android:letterSpacing="-0.03"
+                    android:text="01"
+                    android:textColor="@color/ark_on_accent_light"
+                    android:textSize="34sp" />
+            </LinearLayout>
+
+            <!-- Right Card: #FDE047 Warm Yellow -->
+            <LinearLayout
+                android:id="@+id/cardActiveGestures"
+                android:layout_width="0dp"
+                android:layout_height="152dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_bento_card_yellow"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="top"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="sans-serif-bold"
+                        android:lineSpacingMultiplier="1.1"
+                        android:text="@string/bento_active_gestures"
+                        android:textColor="@color/ark_on_accent_yellow"
+                        android:textSize="18sp" />
+
+                    <ImageButton
+                        android:id="@+id/btnUserGuide"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="@string/cd_gesture_options"
+                        android:padding="4dp"
+                        android:src="@drawable/ic_more_vert"
+                        app:tint="@color/ark_on_accent_yellow" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <TextView
+                    android:id="@+id/tvActiveGesturesCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-bold"
+                    android:letterSpacing="-0.03"
+                    android:text="00"
+                    android:textColor="@color/ark_on_accent_yellow"
+                    android:textSize="34sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Empty State (shown if current filter has no keys) -->
+        <LinearLayout
+            android:id="@+id/emptyFilterState"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_bento_card_dark"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-bold"
+                android:text="@string/empty_keys_title"
+                android:textColor="@color/ark_on_surface"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="sans-serif"
+                android:text="@string/empty_keys_subtitle"
+                android:textColor="@color/ark_on_surface_muted"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Row 3+: Direct Mapped Key Bento Cards Container (avoids RecyclerView-in-ScrollView wrap_content bugs) -->
+        <LinearLayout
+            android:id="@+id/llMappedKeysContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
